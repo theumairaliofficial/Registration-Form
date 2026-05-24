@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Register Now!</h1>
+    </header>
+
+    <main>
+
+        <form>
+
+            <section>
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="name">Enter your Full Name <span class="required">*</span></label>
+                    <input type="text" name="full-name" id="name" placeholder="Your Name" required>
+
+                    <label for="dob">Enter your Date of Birth <span class="required">*</span></label>
+                    <input type="date" name="date-of-birth" id="dob" required>
+
+                    <p>Select your Gender <span class="required">*</span></p>
+                    <div class="inline-inputs">
+                        <label><input type="radio" name="gender" value="Male" required> Male</label>
+                        <label><input type="radio" name="gender" value="Female"> Female</label>
+                        <label><input type="radio" name="gender" value="Prefer not to say"> Prefer not to say</label>
+                    </div>
+
+                    <label for="number">Enter your Phone Number <span class="required">*</span></label>
+                    <input type="tel" name="user-contact" id="number" placeholder="+92XXXXXXXXXX" required>
+
+                </fieldset>
+            </section>
+
+            <section>
+                <fieldset>
+                    <legend>Account Details</legend>
+
+                    <label for="username">Enter your Username <span class="required">*</span></label>
+                    <input type="text" name="username" id="username" placeholder="Must be unique" required>
+
+                    <label for="email">Enter your Email <span class="required">*</span></label>
+                    <input type="email" name="user-email" id="email" placeholder="example@gmail.com" required>
+
+                    <label for="password">Enter your Password <span class="required">*</span></label>
+                    <input type="password" name="user-password" id="password" placeholder="Atleast 8 character long"
+                        minlength="8" required>
+
+                    <label for="confirm-password">Confirm your Password <span class="required">*</span></label>
+                    <input type="password" name="user-repassword" id="confirm-password"
+                        placeholder="Re-enter your password" required>
+
+                </fieldset>
+            </section>
+
+            <section>
+                <fieldset>
+                    <legend>Skills & Expertise</legend>
+
+                    <p>Choose your Skills</p>
+                    <div class="inline-inputs">
+                        <label><input type="checkbox" name="skills[]" value="html"> HTML</label>
+                        <label><input type="checkbox" name="skills[]" value="css"> CSS</label>
+                        <label><input type="checkbox" name="skills[]" value="javascript"> JavaScript</label>
+                        <label><input type="checkbox" name="skills[]" value="python"> Python</label>
+                        <label><input type="checkbox" name="skills[]" value="c++"> C++</label>
+                    </div>
+                </fieldset>
+            </section>
+
+            <section>
+                <fieldset>
+                    <legend>Preferences</legend>
+
+                    <label for="city">Which city do you belong? <span class="required">*</span></label>
+                    <select name="city" id="city" required>
+                        <option value="" disabled selected>Select your City</option>
+                        <option value="islamabad">Islamabad</option>
+                        <option value="rawalpindi">Rawalpindi</option>
+                        <option value="lahore">Lahore</option>
+                        <option value="multan">Multan</option>
+                        <option value="karachi">Karachi</option>
+                    </select>
+
+                    <label for="language">Choose your Language <span class="required">*</span></label>
+                    <select name="language" id="language" required>
+                        <option value="" disabled selected>Select your Language</option>
+                        <option value="english">English</option>
+                        <option value="urdu">Urdu</option>
+                        <option value="arabic">Arabic</option>
+                    </select>
+
+                </fieldset>
+            </section>
+
+            <section>
+                <fieldset>
+                    <legend>Terms & Conditions</legend>
+                    <div class="inline-inputs">
+                        <label>
+                            <input type="checkbox" name="terms" value="accepted" required>I agree to the terms and
+                            conditions <span class="required">*</span>
+                        </label>
+                    </div>
+
+                </fieldset>
+            </section>
+
+            <section class="form-buttons">
+                <button class="submit" type="submit">Submit Now</button>
+                <button class="reset" type="reset">Reset</button>
+            </section>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Registration Form</p>
+    </footer>
+
+</body>
+
+</html>
